@@ -68,7 +68,7 @@ export default function Home() {
         <section id="about">
           <h2>About me</h2>
           <p>
-            I’m Ubaid, a developer based in Durban. I build health apps,
+            I’m Ubaid, a developer and student based in Durban. I’m always learning, improving my skills and exploring new ways to build useful software. I build health apps,
             developer tools and games, and take projects from the first idea
             through to release. I work across TypeScript, React, Next.js and Rust, with a focus on software that people can rely on day to day.
           </p>
@@ -114,7 +114,7 @@ export default function Home() {
           </div>
         </section>
         <section className="highlights" aria-label="Highlights">
-          <a href="#contributions">
+          <a href="#merged-contributions">
             <Image
               src={withBasePath("/icons/spark.svg")}
               alt=""
@@ -134,7 +134,26 @@ export default function Home() {
               and am currently taking part in the fellowship.
             </div>
           </a>
-        </section>
+          <details id="merged-contributions" className="contribution-details">
+            <summary>
+              Explore my merged pull requests across {contributions.length} external
+              projects
+            </summary>
+            <p>
+              These repositories had {totalStars.toLocaleString("en-US")} stars
+              combined on 31 December 2026. I counted each public repository
+              once, excluding my own repositories. Each link opens one of my
+              merged pull requests.
+            </p>
+            <div className="repos">
+              {contributions.map((repo) => (
+                <a key={repo.name} href={repo.url}>
+                  {repo.name}{" "}
+                  <span>{repo.stars.toLocaleString("en-US")} ★</span>
+                </a>
+              ))}
+            </div>
+          </details>        </section>
         <section id="work">
           <h2>Selected work</h2>
           <div className="columns">
@@ -160,35 +179,12 @@ export default function Home() {
         </section>
         <section id="contributions">
           <h2>Tools & experiments</h2>{" "}
-          <div className="showcase">
-            <Image
-              src={withBasePath("/studio-dark.png")}
-              alt="IRUI Studio showing a sortable services table and inspector"
-              width={1280}
-              height={800}
-            />
+          <div className="tool-grid">
             <div>
-              <h3 className="brand">
-                <Image
-                  src={withBasePath("/icons/irui.svg")}
-                  alt=""
-                  width={52}
-                  height={52}
-                />
-                IRUI
-              </h3>
-              <p>
-                I built an immediate-mode UI framework for Rust. A single scene
-                runs on the CPU or GPU, and when nothing changes, the renderer
-                sleeps.
-              </p>
-              <a href={studio + "IRUI-ImmediateRenderingUserInterface"}>
-                Explore IRUI ↗
-              </a>
-              <a href={studio + "IRUI-compare-bench"}>Compare frame costs ↗</a>
+              <h3><a href={studio + "IRUI-ImmediateRenderingUserInterface"}>IRUI ↗</a></h3>
+              <p>An immediate-mode Rust UI framework with CPU and GPU rendering that sleeps when nothing changes.</p>
+              <a href={studio + "IRUI-compare-bench"}>Frame-cost comparisons ↗</a>
             </div>
-          </div>
-          <div className="pair">
             <div>
               <h3>
                 <a href={studio + "sculptis"}>Sculptis ↗</a>
@@ -204,26 +200,7 @@ export default function Home() {
               piece against the original program.
             </div>
           </div>
-          <details>
-            <summary>
-              My merged pull requests across {contributions.length} external
-              projects
-            </summary>
-            <p>
-              These repositories had {totalStars.toLocaleString("en-US")} stars
-              combined on 31 December 2026. I counted each public repository
-              once, excluding my own repositories. Each link opens one of my
-              merged pull requests.
-            </p>
-            <div className="repos">
-              {contributions.map((repo) => (
-                <a key={repo.name} href={repo.url}>
-                  {repo.name}{" "}
-                  <span>{repo.stars.toLocaleString("en-US")} ★</span>
-                </a>
-              ))}
-            </div>
-          </details>
+
         </section>
         <ProjectsSection />
       </main>

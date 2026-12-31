@@ -23,7 +23,7 @@ export const projects: Project[] = [
     description: "A website designed and built for a pharmacy, helping customers find the business and explore its services.",
     liveUrl: "https://maxwellpharmacy.co.za/",
     repoUrl: null,
-    iconSrc: "/icons/pharmacy.svg",
+    iconSrc: "/icons/maxwell.ico",
   },
   {
     slug: "imagekit",
