@@ -23,3 +23,7 @@ npm run test
 ```bash
 npm run build
 ```
+
+## Portfolio content
+
+The pixel landscape and Studio screenshot come from IRUI. The font and IRUI licenses ship in public/. The GitHub total sums lib/content/contributions.json. To refresh it, paginate GitHub search for `author:GamerDubz is:pr is:merged is:public`, exclude GamerDubz and QromaDigital, and keep one merged PR and the current star count per distinct repository. Update the snapshot date in app/page.tsx with the data.

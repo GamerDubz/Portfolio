@@ -12,16 +12,23 @@ const PAGE_SIZE = 10;
 
 export function ProjectsSection() {
   const [page, setPage] = useState(0);
-  const { pageItems, totalPages, currentPage } = paginate(projects, PAGE_SIZE, page);
+  const { pageItems, totalPages, currentPage } = paginate(
+    projects,
+    PAGE_SIZE,
+    page,
+  );
   const shouldReduceMotion = useReducedMotion();
-  const pageTransition = { duration: shouldReduceMotion ? 0 : 0.3, ease: "easeOut" as const };
+  const pageTransition = {
+    duration: shouldReduceMotion ? 0 : 0.3,
+    ease: "easeOut" as const,
+  };
 
   return (
-    <section id="projects" className="mx-auto max-w-6xl px-6 py-20">
+    <section id="projects">
       <Reveal>
-        <h2 className="font-serif-display text-3xl font-medium text-(--color-ink)">Projects</h2>
+        <h2>Project archive</h2>
         <p className="mt-2 max-w-2xl text-(--color-ink-soft)">
-          {projects.length} shipped side projects and experiments — each one a real, working app.
+          {projects.length} side projects and experiments.
         </p>
       </Reveal>
       <div className="relative mt-10 overflow-hidden py-2">
@@ -42,7 +49,7 @@ export function ProjectsSection() {
                 setPage((p) => Math.max(0, p - 1));
               }
             }}
-            className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5"
+            className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
           >
             {pageItems.map((project) => (
               <ProjectCard key={project.slug} project={project} />

@@ -5,7 +5,10 @@ import { withBasePath } from "@/lib/base-path";
 import { EuropeanNightsIcon } from "./project-icons/european-nights-icon";
 import { SvgTo3dIcon } from "./project-icons/svg-to-3d-icon";
 
-const FALLBACK_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
+const FALLBACK_ICONS: Record<
+  string,
+  React.ComponentType<{ className?: string }>
+> = {
   "european-nights": EuropeanNightsIcon,
   "svg-to-3d-converter": SvgTo3dIcon,
 };
@@ -17,16 +20,22 @@ export function ProjectCard({ project }: { project: Project }) {
     <article className="flex h-full flex-col rounded-xl border border-(--color-line) bg-(--color-surface) p-5 transition-transform duration-300 hover:-translate-y-1">
       <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-(--color-bg) text-(--color-ink)">
         {project.iconSrc ? (
-          <Image src={withBasePath(project.iconSrc)} alt="" width={22} height={22} aria-hidden="true" />
+          <Image
+            src={withBasePath(project.iconSrc)}
+            alt=""
+            width={22}
+            height={22}
+            aria-hidden="true"
+          />
         ) : FallbackIcon ? (
           <FallbackIcon className="h-[22px] w-[22px]" />
         ) : null}
       </div>
-      <h3 className="mt-4 text-base font-semibold text-(--color-ink)">{project.name}</h3>
-      <p className="mt-1.5 flex-1 text-sm leading-relaxed text-(--color-ink-soft)">
+      <h3 className="mt-4  text-(--color-ink)">{project.name}</h3>
+      <p className="mt-1.5 flex-1 text-base leading-relaxed text-(--color-ink-soft)">
         {project.description}
       </p>
-      <div className="mt-4 flex items-center gap-4 text-sm font-medium">
+      <div className="mt-4 flex items-center gap-4 text-base font-medium">
         <a
           href={project.liveUrl}
           target="_blank"
