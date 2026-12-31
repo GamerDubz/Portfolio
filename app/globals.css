@@ -878,3 +878,13 @@ footer strong {
     transition: none;
   }
 }
+
+.stars-disclosure{display:contents}
+.stars-disclosure summary{grid-column:1;grid-row:1}
+.fellowship-highlight{grid-column:2;grid-row:1}
+.contribution-list{grid-column:1/-1;grid-row:2;border-top:1px solid var(--card-border);padding-top:24px}
+.contribution-list>p{max-width:80ch;margin-bottom:24px;font-size:16px}
+.stars-disclosure .repos{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
+@media(max-width:850px){.fellowship-highlight{grid-column:1;grid-row:2}.contribution-list{grid-row:3}.stars-disclosure .repos{grid-template-columns:1fr}}
+.stars-disclosure::details-content{display:contents}
+.stars-disclosure:not([open]) .contribution-list{display:none}

@@ -17,9 +17,9 @@ const totalStars = contributions.reduce(
 );
 const studio = "https://github.com/QromaDigital/";
 const products: Record<string, string> = {
-  Yana: "I built offline medication tracking for patients in New Zealand and a dashboard for their pharmacies, working with health professionals in New Zealand.",
+  Yana: "A medication and health app for people in New Zealand, bringing daily tracking and pharmacy support together. I developed it with health professionals in New Zealand, with offline access and a companion pharmacy dashboard.",
   DoseStreaks:
-    "My Android app helps South Africans track medication and vitals. It reads medicine labels on the device. I worked with health professionals in South Africa to develop it.",
+    "A health companion for iPhone and Android that helps South Africans build a consistent medication routine and keep an eye on their vitals. Developed with South African health professionals, it includes on-device medicine-label scanning and guidance tailored to local needs.",
 };
 
 export default function Home() {
@@ -143,11 +143,9 @@ export default function Home() {
                 Combined across {contributions.length} projects I’ve contributed
                 to.
               </div>
-              <span className="disclosure-arrow" aria-hidden="true">
-                ⌄
-              </span>
+
             </summary>
-            <p>
+<div className="contribution-list">            <p>
               These repositories had {totalStars.toLocaleString("en-US")} stars
               combined on 31 December 2026. I counted each public repository
               once, excluding my own repositories. Each link opens one of my
@@ -161,7 +159,7 @@ export default function Home() {
                 </a>
               ))}
             </div>
-          </details>{" "}
+</div>          </details>{" "}
           <div className="fellowship-highlight">
             <Trophy size={46} fill="var(--gold)" aria-hidden="true" />
             <div>
