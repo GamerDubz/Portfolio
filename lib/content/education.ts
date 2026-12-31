@@ -6,8 +6,9 @@ export type EducationEntry = {
 
 export const education: EducationEntry[] = [
   {
-    credential: "Higher Certificate in Mobile and Web Development, Computer Science",
+    credential:
+      "Higher Certificate in Mobile and Web Development, Computer Science",
     institution: "Emeris",
-    period: "Feb 2026 – Nov 2027",
+    period: "Completed 2026 - Certificate awarded",
   },
 ];

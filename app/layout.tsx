@@ -4,7 +4,7 @@ import "./globals.css";
 
 const SITE_TITLE = "Ubaid Desai — Full-Stack Developer";
 const SITE_DESCRIPTION =
-  "Ubaid Desai is a full-stack developer and founder of Qroma in Durban, South Africa. Explore his Rust UI work, health apps and open-source projects.";
+  "Ubaid Desai is a full-stack developer in Durban, South Africa. Explore his Rust UI work, health apps and open-source projects.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`https://gamerdubz.github.io${BASE_PATH}/`),

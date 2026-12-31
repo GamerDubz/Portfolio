@@ -8,7 +8,7 @@ import { ProjectCard } from "./project-card";
 import { PaginationControls } from "./pagination-controls";
 import { Reveal } from "./reveal";
 
-const PAGE_SIZE = 10;
+const PAGE_SIZE = 6;
 
 export function ProjectsSection() {
   const [page, setPage] = useState(0);
@@ -49,7 +49,7 @@ export function ProjectsSection() {
                 setPage((p) => Math.max(0, p - 1));
               }
             }}
-            className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
+            className="archive-grid grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"
           >
             {pageItems.map((project) => (
               <ProjectCard key={project.slug} project={project} />
@@ -57,6 +57,15 @@ export function ProjectsSection() {
           </motion.div>
         </AnimatePresence>
       </div>
+      <article className="pharmacy-project">
+        <h3>
+          <a href="https://maxwellpharmacy.co.za/">Maxwell Centre Pharmacy ↗</a>
+        </h3>
+        <p>
+          A website I designed and built for a pharmacy, helping customers find
+          the business and learn about its services.
+        </p>
+      </article>
       <PaginationControls
         currentPage={currentPage}
         totalPages={totalPages}
