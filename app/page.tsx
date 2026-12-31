@@ -1,3 +1,4 @@
+import { ContributionsDisclosure } from "@/components/contributions-disclosure";
 import Image from "next/image";
 import { GithubIcon } from "@/components/social-icons/github-icon";
 import Script from "next/script";
@@ -130,9 +131,8 @@ export default function Home() {
           </div>
         </section>
         <section className="highlights" aria-label="Highlights">
-          <details id="merged-contributions" className="stars-disclosure">
-            <summary>
-              <Image
+          <ContributionsDisclosure heading={<>
+            <Image
                 src={withBasePath("/icons/spark.svg")}
                 alt=""
                 width={46}
@@ -144,7 +144,7 @@ export default function Home() {
                 to.
               </div>
 
-            </summary>
+            </>}>
 <div className="contribution-list">            <p>
               These repositories had {totalStars.toLocaleString("en-US")} stars
               combined on 31 December 2026. I counted each public repository
@@ -159,7 +159,7 @@ export default function Home() {
                 </a>
               ))}
             </div>
-</div>          </details>{" "}
+</div>          </ContributionsDisclosure>{" "}
           <div className="fellowship-highlight">
             <Trophy size={46} fill="var(--gold)" aria-hidden="true" />
             <div>

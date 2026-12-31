@@ -124,10 +124,10 @@
 
   function drawClouds(width, height, time) {
     const compact = width < 285;
-    clouds.forEach(({ left, top, puffs }, index) => {
+    clouds.forEach(({ left, top, puffs }) => {
       const scale = compact ? 0.53 : 1;
       const anchor = compact ? (left < 0.5 ? 0.012 : 0.988) : left;
-      const drift = Math.sin(time * 0.08 + index * 2) * (compact ? 2 : 6);
+      const drift = ((width * anchor + time * (compact ? 1.2 : 2.4) + 30) % (width + 60)) - width * anchor - 30;
       const x = Math.round(width * anchor + drift);
       const y = Math.round(height * top);
       for (let column = -30; column <= 30; column++) {
@@ -190,12 +190,13 @@
       }
     }
   }
+  const startedAt = performance.now();
   function restart() {
     clearInterval(animation);
     if (!isVisible || document.hidden) return;
-    draw(0);
+    draw((performance.now() - startedAt) / 1000);
     if (!reducedMotion.matches) {
-      animation = setInterval(() => draw(performance.now() / 1000), 100);
+      animation = setInterval(() => draw((performance.now() - startedAt) / 1000), 100);
     }
   }
   new ResizeObserver(buildLandscape).observe(canvas);
@@ -206,3 +207,4 @@
   reducedMotion.addEventListener("change", restart);
   document.addEventListener("visibilitychange", restart);
 })();
+

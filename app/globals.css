@@ -887,4 +887,12 @@ footer strong {
 .stars-disclosure .repos{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
 @media(max-width:850px){.fellowship-highlight{grid-column:1;grid-row:2}.contribution-list{grid-row:3}.stars-disclosure .repos{grid-template-columns:1fr}}
 .stars-disclosure::details-content{display:contents}
-.stars-disclosure:not([open]) .contribution-list{display:none}
+
+
+.stars-toggle{grid-column:1;grid-row:1;display:flex;align-items:center;gap:20px;width:100%;text-align:left;font:inherit;font-weight:400;color:var(--ink);background:transparent;border:0;border-radius:0;box-shadow:none;padding:.55em 0;cursor:pointer}
+.stars-toggle:hover,.stars-toggle:active{transform:none;filter:none;box-shadow:none;background:transparent}
+.stars-toggle:hover h2{text-decoration:underline;text-underline-offset:5px}
+.contribution-panel{grid-column:1/-1;grid-row:2;overflow:hidden}
+.contribution-panel .contribution-list{padding-bottom:12px}
+@media(max-width:850px){.contribution-panel{grid-row:3}}
+
