@@ -17,9 +17,9 @@ const totalStars = contributions.reduce(
 );
 const studio = "https://github.com/QromaDigital/";
 const products: Record<string, string> = {
-  Yana: "I built offline medication tracking for patients in New Zealand and a dashboard for their pharmacies.",
+  Yana: "I built offline medication tracking for patients in New Zealand and a dashboard for their pharmacies, working with health professionals in New Zealand.",
   DoseStreaks:
-    "My Android app helps South Africans track medication and vitals. It reads medicine labels on the device.",
+    "My Android app helps South Africans track medication and vitals. It reads medicine labels on the device. I worked with health professionals in South Africa to develop it.",
 };
 
 export default function Home() {
@@ -68,11 +68,27 @@ export default function Home() {
         <section id="about">
           <h2>About me</h2>
           <p>
-            I’m Ubaid, a developer and student based in Durban. I’m always learning, improving my skills and exploring new ways to build useful software. I build health apps,
-            developer tools and games, and take projects from the first idea
-            through to release. I work across TypeScript, React, Next.js and Rust, with a focus on software that people can rely on day to day.
+            I’m Ubaid, a developer and student based in Durban. I’m always
+            learning, improving my skills and exploring new ways to build useful
+            software. I build health apps, developer tools and games, and take
+            projects from the first idea through to release. I work across
+            TypeScript, React, Next.js and Rust, with a focus on software that
+            people can rely on day to day.
           </p>
-          <div className="about-story"><p>My work ranges from medication tracking and pharmacy workflows to rendering engines and browser games. I enjoy understanding the whole system, from the interface someone touches to the data and logic behind it.</p><p>I also contribute to other developers’ projects, reproduce bugs and test software. That experience shapes how I build my own work, with clear interfaces, practical documentation and attention to what happens when something goes wrong.</p></div>
+          <div className="about-story">
+            <p>
+              My work ranges from medication tracking and pharmacy workflows to
+              rendering engines and browser games. I enjoy understanding the
+              whole system, from the interface someone touches to the data and
+              logic behind it.
+            </p>
+            <p>
+              I also contribute to other developers’ projects, reproduce bugs
+              and test software. That experience shapes how I build my own work,
+              with clear interfaces, practical documentation and attention to
+              what happens when something goes wrong.
+            </p>
+          </div>
           <div className="pair">
             <div>
               <h3>Education & fellowship</h3>
@@ -114,30 +130,22 @@ export default function Home() {
           </div>
         </section>
         <section className="highlights" aria-label="Highlights">
-          <a href="#merged-contributions">
-            <Image
-              src={withBasePath("/icons/spark.svg")}
-              alt=""
-              width={46}
-              height={46}
-            />
-            <div>
-              <h2>{(totalStars / 1_000_000).toFixed(2)}M GitHub stars</h2>
-              Combined across {contributions.length} projects I’ve contributed
-              to.
-            </div>
-          </a>
-          <a href="#about">
-            <Trophy size={46} fill="var(--gold)" aria-hidden="true" />
-            <div>
-              <h2>Jim Leech Mastercard Foundation Fellowship</h2>I was accepted
-              and am currently taking part in the fellowship.
-            </div>
-          </a>
-          <details id="merged-contributions" className="contribution-details">
+          <details id="merged-contributions" className="stars-disclosure">
             <summary>
-              Explore my merged pull requests across {contributions.length} external
-              projects
+              <Image
+                src={withBasePath("/icons/spark.svg")}
+                alt=""
+                width={46}
+                height={46}
+              />
+              <div>
+                <h2>{(totalStars / 1_000_000).toFixed(2)}M GitHub stars</h2>
+                Combined across {contributions.length} projects I’ve contributed
+                to.
+              </div>
+              <span className="disclosure-arrow" aria-hidden="true">
+                ⌄
+              </span>
             </summary>
             <p>
               These repositories had {totalStars.toLocaleString("en-US")} stars
@@ -153,7 +161,15 @@ export default function Home() {
                 </a>
               ))}
             </div>
-          </details>        </section>
+          </details>{" "}
+          <div className="fellowship-highlight">
+            <Trophy size={46} fill="var(--gold)" aria-hidden="true" />
+            <div>
+              <h2>Jim Leech Mastercard Foundation Fellowship</h2>I was accepted
+              and am currently taking part in the fellowship.
+            </div>
+          </div>
+        </section>
         <section id="work">
           <h2>Selected work</h2>
           <div className="columns">
@@ -181,9 +197,15 @@ export default function Home() {
           <h2>Tools & experiments</h2>{" "}
           <div className="tool-grid">
             <div>
-              <h3><a href={studio + "IRUI-ImmediateRenderingUserInterface"}>IRUI ↗</a></h3>
-              <p>An immediate-mode Rust UI framework with CPU and GPU rendering that sleeps when nothing changes.</p>
-              <a href={studio + "IRUI-compare-bench"}>Frame-cost comparisons ↗</a>
+              <h3>
+                <a href={studio + "IRUI-ImmediateRenderingUserInterface"}>
+                  IRUI ↗
+                </a>
+              </h3>
+              <p>
+                An immediate-mode Rust UI framework with CPU and GPU rendering
+                that sleeps when nothing changes.
+              </p>
             </div>
             <div>
               <h3>
@@ -200,7 +222,6 @@ export default function Home() {
               piece against the original program.
             </div>
           </div>
-
         </section>
         <ProjectsSection />
       </main>
