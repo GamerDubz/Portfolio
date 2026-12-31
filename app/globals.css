@@ -9,7 +9,7 @@
 :root {
   --ink: #090a10;
   --blue: #073ff6;
-  --paper: #fff9eb;
+  --paper: #ffffff;
   --line: 3px solid var(--ink);
   --pixel: 700 clamp(16px, 1.6vw, 24px)/1.1 Pixel, monospace;
   --rule: #ded5bf;
@@ -608,7 +608,7 @@ main > section {
   line-height: 1.3;
 }
 .columns article {
-  background: #fffdf7;
+  background: #ffffff;
   border: 1px solid var(--card-border);
   border-radius: 18px;
   padding: 32px;
@@ -639,7 +639,7 @@ main > section {
   padding: 28px;
   border: 1px solid var(--card-border);
   border-radius: 18px;
-  background: #fffdf8;
+  background: #ffffff;
   box-shadow: none;
   overflow: visible;
   transition:
@@ -656,7 +656,7 @@ main > section {
   justify-content: center;
   width: 56px;
   height: 56px;
-  background: #f0eee5;
+  background: #ffffff;
   border-radius: 14px;
   margin-bottom: 22px;
 }
@@ -762,7 +762,7 @@ footer strong {
   padding: 28px;
   border: 1px solid var(--card-border);
   border-radius: 18px;
-  background: #fffdf8;
+  background: #ffffff;
 }
 .tool-grid h3 {
   margin-bottom: 16px;
@@ -779,7 +779,7 @@ footer strong {
   padding: 20px 24px;
   border: 1px solid var(--card-border);
   border-radius: 14px;
-  background: #fffdf8;
+  background: #ffffff;
 }
 .contribution-details summary {
   font-size: 18px;
