@@ -896,3 +896,12 @@ footer strong {
 .contribution-panel .contribution-list{padding-bottom:12px}
 @media(max-width:850px){.contribution-panel{grid-row:3}}
 
+
+.animated-disclosure{border-top:2px solid var(--rule);margin-top:1em;padding-top:.5em}
+.disclosure-toggle{display:flex;justify-content:flex-start;gap:12px;width:100%;min-height:44px;text-align:left;font:600 18px/1.5 Arial,sans-serif;color:var(--ink);padding:.55em 0;border:0;border-radius:0;box-shadow:none;background:transparent}
+.disclosure-toggle:hover,.disclosure-toggle:active{transform:none;box-shadow:none;background:transparent;filter:none;color:var(--blue)}
+.disclosure-marker{display:inline-block;transition:transform .35s}
+.disclosure-marker.is-open{transform:rotate(90deg)}
+.disclosure-content{overflow:hidden}
+.disclosure-inner{padding:8px 0 16px}
+@media(prefers-reduced-motion:reduce){.disclosure-marker{transition:none}}

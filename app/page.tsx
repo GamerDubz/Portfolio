@@ -1,3 +1,4 @@
+import { AnimatedDisclosure } from "@/components/animated-disclosure";
 import { ContributionsDisclosure } from "@/components/contributions-disclosure";
 import Image from "next/image";
 import { GithubIcon } from "@/components/social-icons/github-icon";
@@ -104,28 +105,26 @@ export default function Home() {
                   {item.institution} · {item.period}
                 </p>
               ))}
-              <details>
-                <summary>Skills & tools</summary>
+              <AnimatedDisclosure heading="Skills & tools">
                 <p>Rust · IRUI · CPU and GPU rendering</p>
                 {skillGroups.map((group) => (
                   <p key={group.title}>{group.skills}</p>
                 ))}
-              </details>
+              </AnimatedDisclosure>
             </div>
             <div>
               <h3>Experience</h3>
               {experience
                 .filter((item) => !item.role.startsWith("Student"))
                 .map((item) => (
-                  <details key={item.role}>
-                    <summary>{item.role}</summary>
+                  <AnimatedDisclosure key={item.role} heading={item.role}>
                     <strong>
                       {item.org} · {item.start} – {item.end}
                     </strong>
                     {item.bullets.map((line) => (
                       <p key={line}>{line}</p>
                     ))}
-                  </details>
+                  </AnimatedDisclosure>
                 ))}
             </div>
           </div>
