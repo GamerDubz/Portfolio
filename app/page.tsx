@@ -70,8 +70,9 @@ export default function Home() {
           <p>
             I’m Ubaid, a developer based in Durban. I build health apps,
             developer tools and games, and take projects from the first idea
-            through to release.
+            through to release. I work across TypeScript, React, Next.js and Rust, with a focus on software that people can rely on day to day.
           </p>
+          <div className="about-story"><p>My work ranges from medication tracking and pharmacy workflows to rendering engines and browser games. I enjoy understanding the whole system, from the interface someone touches to the data and logic behind it.</p><p>I also contribute to other developers’ projects, reproduce bugs and test software. That experience shapes how I build my own work, with clear interfaces, practical documentation and attention to what happens when something goes wrong.</p></div>
           <div className="pair">
             <div>
               <h3>Education & fellowship</h3>

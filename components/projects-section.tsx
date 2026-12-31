@@ -28,7 +28,7 @@ export function ProjectsSection() {
       <Reveal>
         <h2>Project archive</h2>
         <p className="mt-2 max-w-2xl text-(--color-ink-soft)">
-          {projects.length} side projects and experiments.
+          {projects.length} client websites, useful tools and experiments.
         </p>
       </Reveal>
       <div className="relative mt-10 overflow-hidden py-2">
@@ -57,15 +57,6 @@ export function ProjectsSection() {
           </motion.div>
         </AnimatePresence>
       </div>
-      <article className="pharmacy-project">
-        <h3>
-          <a href="https://maxwellpharmacy.co.za/">Maxwell Centre Pharmacy ↗</a>
-        </h3>
-        <p>
-          A website I designed and built for a pharmacy, helping customers find
-          the business and learn about its services.
-        </p>
-      </article>
       <PaginationControls
         currentPage={currentPage}
         totalPages={totalPages}

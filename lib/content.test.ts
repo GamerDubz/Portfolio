@@ -62,8 +62,8 @@ describe("about", () => {
 });
 
 describe("projects", () => {
-  it("has exactly 23 entries", () => {
-    expect(projects.length).toBe(23);
+  it("has exactly 24 entries", () => {
+    expect(projects.length).toBe(24);
   });
 
   it("has a unique slug per project", () => {

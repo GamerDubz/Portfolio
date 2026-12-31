@@ -18,6 +18,14 @@ export const projects: Project[] = [
     iconSrc: "/icons/thefixsir.png",
   },
   {
+    slug: "maxwell-pharmacy",
+    name: "Maxwell Centre Pharmacy",
+    description: "A website designed and built for a pharmacy, helping customers find the business and explore its services.",
+    liveUrl: "https://maxwellpharmacy.co.za/",
+    repoUrl: null,
+    iconSrc: "/icons/pharmacy.svg",
+  },
+  {
     slug: "imagekit",
     name: "ImageKit",
     description:
